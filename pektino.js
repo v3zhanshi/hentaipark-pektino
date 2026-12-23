@@ -79,13 +79,15 @@ Park.register({
       "该视频暂无可用播放地址": "لا يتوفر رابط تشغيل لهذا الفيديو", "评论暂不支持此操作": "إجراء التعليقات هذا غير مدعوم",
     },
   },
-  key: 'pektino', name: 'Pektino', version: '0.0.2', minAppVersion: '0.13.6',
+  key: 'pektino', name: 'Pektino', version: '0.0.3', minAppVersion: '0.13.6',
   type: 'video', category: 'adult', color: '#1D9BF0',
   description: 'X（Twitter）成人视频排行榜，支持日榜、周榜、月榜、标签分类、搜索与 MP4 播放',
   homepage: 'https://pektino.com', domains: ['pektino.com'], language: 'zh',
   linkPatterns: ['pektino\\.com/(?:[a-z]{2}(?:-[A-Za-z]{2})?/)?movie/([A-Za-z0-9_-]{10,40})'],
   idPattern: '^[A-Za-z0-9_-]{10,40}$',
-  network: { mode: 'native', vpnHint: true },
+  // 走应用内浏览器的 TLS：部分网络/出口下原生 TLS 会被站点的 WAF/Cloudflare 拦截，
+  // 浏览器模式由内置 WebView 发出真实浏览器请求（复用站点 Cookie 与验证状态）。
+  network: { mode: 'browser', origin: 'https://pektino.com', vpnHint: true },
   // video.twimg.com 会拒绝 Referer=https://pektino.com/（403），原生媒体层默认会带 media.origin 作为 Referer，
   // 因此显式允许 x.com / twitter.com 作为 Referer 来源，并在 videos() 里返回 Referer: https://x.com/。
   media: { mode: 'native', scope: 'session', origin: 'https://pektino.com', referrerDomains: ['x.com', 'twitter.com'] },
@@ -187,9 +189,10 @@ Park.register({
     return item;
   },
   async api(path, params) {
+    // 浏览器模式下 Referer 属于脚本不可设置的禁止头，交给浏览器自动携带同源 Referer。
     const res = await this.http.get(this.BASE + path, {
       params, timeout: 30000,
-      headers: { Referer: this.BASE + '/', Accept: 'application/json' },
+      headers: { Accept: 'application/json' },
     });
     if (res.status === 404) throw Park.error('NOT_FOUND', '影片不存在');
     if (res.status === 403 || res.status === 429) throw Park.error('BLOCKED', '访问受限');

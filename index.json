@@ -1,0 +1,18 @@
+{
+  "name": "Pektino 站点仓库",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "pektino",
+      "name": "Pektino",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "apiVersion": 2,
+      "type": "video",
+      "category": "adult",
+      "description": "X（Twitter）成人视频排行榜，支持日榜、周榜、月榜、标签分类、搜索与 MP4 播放",
+      "file": "pektino.js",
+      "sha256": "561c4034c72481c31782d602ad8fac0889529b826574627b207052e05d09dd81"
+    }
+  ]
+}

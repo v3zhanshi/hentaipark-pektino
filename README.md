@@ -1,0 +1,35 @@
+# HentaiPark — Pektino 站点插件
+
+X（Twitter）成人视频排行榜站点 [Pektino](https://pektino.com/zh-CN) 的 HentaiPark 插件源码。
+
+## 文件
+
+| 文件 | 说明 |
+|---|---|
+| `pektino.js` | 站点插件（key `pektino`，v0.0.2） |
+| `index.json` | HentaiPark 站点仓库索引（可用「站点管理 → 添加站点」填仓库地址） |
+
+## 在 HentaiPark 中安装
+
+- **站点仓库地址**（「站点管理 → 添加站点」粘贴）：
+  `https://raw.githubusercontent.com/v3zhanshi/hentaipark-pektino/main/index.json`
+- **脚本直链**（同样在「添加站点」粘贴）：
+  `https://raw.githubusercontent.com/v3zhanshi/hentaipark-pektino/main/pektino.js`
+- 或者把 `pektino.js` 下载到手机，用「站点管理 → 文件」本地安装。
+
+## 镜像（raw 打不开时用）
+
+- 仓库索引：`https://cdn.jsdelivr.net/gh/v3zhanshi/hentaipark-pektino@main/index.json`
+- 脚本直链：`https://cdn.jsdelivr.net/gh/v3zhanshi/hentaipark-pektino@main/pektino.js`
+
+## SHA-256
+
+`pektino.js`: `561c4034c72481c31782d602ad8fac0889529b826574627b207052e05d09dd81`
+
+## 功能
+
+排行榜（每日/每周/每月/总榜/飙升/宝藏发掘/随机 × 最多点赞/最多观看/最新发布）、标签分类、标签搜索、详情（标签、相关作品）、MP4 原画播放、只读评论。
+
+## 注意
+
+播放与浏览需能访问 pektino.com 与 video.twimg.com（需要代理）。客户端建议 HentaiPark Windows v0.18.x+ / Android v0.18.x+（Windows v0.17.5 存在站点页列表不显示的已知问题，v0.18.1 已修复；播放需插件 v0.0.2 的 Referer 处理）。

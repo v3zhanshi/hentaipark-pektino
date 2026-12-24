@@ -7,7 +7,7 @@ Park.register({
       "每日": "每日", "每周": "每週", "每月": "每月", "总榜": "總榜", "飙升": "飆升", "宝藏发掘": "寶藏發掘", "随机": "隨機",
       "最多点赞": "最多按讚", "最多观看": "最多觀看", "最新发布": "最新發布", "标签": "標籤", "全部": "全部",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "輸入標籤名稱搜尋，例如：素人、巨乳、動漫 / 二次元",
-      "排行榜选项无效": "排行榜選項無效", "分类选项无效": "分類選項無效", "未知视频列表": "未知影片列表",
+      "排行榜选项无效": "排行榜選項無效", "时长": "時長", "按时长": "按時長", "0-5分钟": "0-5分鐘", "5-15分钟": "5-15分鐘", "15-30分钟": "15-30分鐘", "30分钟-1小时": "30分鐘-1小時", "1小时以上": "1小時以上", "时长选项无效": "時長選項無效", "分类选项无效": "分類選項無效", "未知视频列表": "未知影片列表",
       "页码无效": "頁碼無效", "视频编号无效": "影片編號無效", "影片不存在": "影片不存在", "访问受限": "存取受限",
       "站点返回 HTTP {status}": "站點回傳 HTTP {status}", "站点数据解析失败": "站點資料解析失敗", "标签数据解析失败": "標籤資料解析失敗",
       "该视频暂无可用播放地址": "此影片暫無可用播放位址", "评论暂不支持此操作": "評論暫不支援此操作",
@@ -18,7 +18,7 @@ Park.register({
       "每日": "日間", "每周": "週間", "每月": "月間", "总榜": "全期間", "飙升": "急上昇", "宝藏发掘": "宝探し", "随机": "ランダム",
       "最多点赞": "いいね順", "最多观看": "再生数順", "最新发布": "新着順", "标签": "タグ", "全部": "すべて",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "タグ名で検索（例：素人、巨乳、アニメ・二次元）",
-      "排行榜选项无效": "ランキングのオプションが無効です", "分类选项无效": "カテゴリのオプションが無効です", "未知视频列表": "不明な動画リストです",
+      "排行榜选项无效": "ランキングのオプションが無効です", "时长": "長さ", "按时长": "再生時間順", "0-5分钟": "0-5分", "5-15分钟": "5-15分", "15-30分钟": "15-30分", "30分钟-1小时": "30分-1時間", "1小时以上": "1時間以上", "时长选项无效": "長さのオプションが無効です", "分类选项无效": "カテゴリのオプションが無効です", "未知视频列表": "不明な動画リストです",
       "页码无效": "ページ番号が無効です", "视频编号无效": "動画IDが無効です", "影片不存在": "動画が見つかりません", "访问受限": "アクセスが制限されています",
       "站点返回 HTTP {status}": "サイトが HTTP {status} を返しました", "站点数据解析失败": "サイトデータの解析に失敗しました", "标签数据解析失败": "タグデータの解析に失敗しました",
       "该视频暂无可用播放地址": "この動画に利用可能な再生URLがありません", "评论暂不支持此操作": "このコメント操作には対応していません",
@@ -29,7 +29,7 @@ Park.register({
       "每日": "일간", "每周": "주간", "每月": "월간", "总榜": "전체 기간", "飙升": "급상승", "宝藏发掘": "보물 찾기", "随机": "무작위",
       "最多点赞": "좋아요순", "最多观看": "조회수순", "最新发布": "최신순", "标签": "태그", "全部": "전체",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "태그 이름으로 검색 (예: 아마추어, 큰 가슴, 애니메이션)",
-      "排行榜选项无效": "랭킹 옵션이 올바르지 않습니다", "分类选项无效": "분류 옵션이 올바르지 않습니다", "未知视频列表": "알 수 없는 영상 목록입니다",
+      "排行榜选项无效": "랭킹 옵션이 올바르지 않습니다", "时长": "길이", "按时长": "재생 시간순", "0-5分钟": "0-5분", "5-15分钟": "5-15분", "15-30分钟": "15-30분", "30分钟-1小时": "30분-1시간", "1小时以上": "1시간 이상", "时长选项无效": "길이 옵션이 올바르지 않습니다", "分类选项无效": "분류 옵션이 올바르지 않습니다", "未知视频列表": "알 수 없는 영상 목록입니다",
       "页码无效": "페이지 번호가 올바르지 않습니다", "视频编号无效": "영상 번호가 올바르지 않습니다", "影片不存在": "영상을 찾을 수 없습니다", "访问受限": "접근이 제한되었습니다",
       "站点返回 HTTP {status}": "사이트가 HTTP {status}를 반환했습니다", "站点数据解析失败": "사이트 데이터를 분석하지 못했습니다", "标签数据解析失败": "태그 데이터를 분석하지 못했습니다",
       "该视频暂无可用播放地址": "이 영상에는 재생 가능한 주소가 없습니다", "评论暂不支持此操作": "댓글에서는 이 작업을 지원하지 않습니다",
@@ -40,7 +40,7 @@ Park.register({
       "每日": "Daily", "每周": "Weekly", "每月": "Monthly", "总榜": "All time", "飙升": "Trending", "宝藏发掘": "Hidden gems", "随机": "Random",
       "最多点赞": "Most liked", "最多观看": "Most viewed", "最新发布": "Newest", "标签": "Tag", "全部": "All",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "Search by tag name, e.g. 素人, 巨乳, アニメ・二次元",
-      "排行榜选项无效": "Invalid ranking options", "分类选项无效": "Invalid category options", "未知视频列表": "Unknown video list",
+      "排行榜选项无效": "Invalid ranking options", "时长": "Duration", "按时长": "Longest", "0-5分钟": "0–5 min", "5-15分钟": "5–15 min", "15-30分钟": "15–30 min", "30分钟-1小时": "30 min–1 hour", "1小时以上": "Over 1 hour", "时长选项无效": "Invalid duration options", "分类选项无效": "Invalid category options", "未知视频列表": "Unknown video list",
       "页码无效": "Invalid page number", "视频编号无效": "Invalid video ID", "影片不存在": "Video not found", "访问受限": "Access is restricted",
       "站点返回 HTTP {status}": "The site returned HTTP {status}", "站点数据解析失败": "Could not parse the site data", "标签数据解析失败": "Could not parse the tag data",
       "该视频暂无可用播放地址": "No playable URL is available for this video", "评论暂不支持此操作": "This comment action is not supported",
@@ -51,7 +51,7 @@ Park.register({
       "每日": "Diario", "每周": "Semanal", "每月": "Mensual", "总榜": "De todos los tiempos", "飙升": "En tendencia", "宝藏发掘": "Joyas ocultas", "随机": "Aleatorio",
       "最多点赞": "Más gustados", "最多观看": "Más vistos", "最新发布": "Más recientes", "标签": "Etiqueta", "全部": "Todos",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "Busca por nombre de etiqueta, p. ej. 素人, 巨乳, アニメ・二次元",
-      "排行榜选项无效": "Opciones de clasificación no válidas", "分类选项无效": "Opciones de categoría no válidas", "未知视频列表": "Lista de vídeos desconocida",
+      "排行榜选项无效": "Opciones de clasificación no válidas", "时长": "Duración", "按时长": "Más largos", "0-5分钟": "0–5 min", "5-15分钟": "5–15 min", "15-30分钟": "15–30 min", "30分钟-1小时": "30 min–1 hora", "1小时以上": "Más de 1 hora", "时长选项无效": "Opciones de duración no válidas", "分类选项无效": "Opciones de categoría no válidas", "未知视频列表": "Lista de vídeos desconocida",
       "页码无效": "Número de página no válido", "视频编号无效": "ID de vídeo no válido", "影片不存在": "No se encontró el vídeo", "访问受限": "Acceso restringido",
       "站点返回 HTTP {status}": "El sitio devolvió HTTP {status}", "站点数据解析失败": "No se pudieron interpretar los datos del sitio", "标签数据解析失败": "No se pudieron interpretar los datos de etiquetas",
       "该视频暂无可用播放地址": "No hay una URL reproducible disponible para este vídeo", "评论暂不支持此操作": "Esta acción de comentarios no es compatible",
@@ -62,7 +62,7 @@ Park.register({
       "每日": "Дневной", "每周": "Недельный", "每月": "Месячный", "总榜": "За всё время", "飙升": "В тренде", "宝藏发掘": "Скрытые сокровища", "随机": "Случайно",
       "最多点赞": "Больше лайков", "最多观看": "Больше просмотров", "最新发布": "Сначала новые", "标签": "Тег", "全部": "Все",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "Поиск по названию тега, например: 素人, 巨乳, アニメ・二次元",
-      "排行榜选项无效": "Недопустимые параметры рейтинга", "分类选项无效": "Недопустимые параметры категории", "未知视频列表": "Неизвестный список видео",
+      "排行榜选项无效": "Недопустимые параметры рейтинга", "时长": "Длительность", "按时长": "По длительности", "0-5分钟": "0–5 мин", "5-15分钟": "5–15 мин", "15-30分钟": "15–30 мин", "30分钟-1小时": "30 мин–1 час", "1小时以上": "Более 1 часа", "时长选项无效": "Недопустимые параметры длительности", "分类选项无效": "Недопустимые параметры категории", "未知视频列表": "Неизвестный список видео",
       "页码无效": "Недопустимый номер страницы", "视频编号无效": "Недопустимый идентификатор видео", "影片不存在": "Видео не найдено", "访问受限": "Доступ ограничен",
       "站点返回 HTTP {status}": "Сайт вернул HTTP {status}", "站点数据解析失败": "Не удалось разобрать данные сайта", "标签数据解析失败": "Не удалось разобрать данные тегов",
       "该视频暂无可用播放地址": "Для этого видео нет доступной ссылки для воспроизведения", "评论暂不支持此操作": "Это действие с комментариями не поддерживается",
@@ -73,13 +73,13 @@ Park.register({
       "每日": "يومي", "每周": "أسبوعي", "每月": "شهري", "总榜": "كل الأوقات", "飙升": "رائج", "宝藏发掘": "جواهر مخفية", "随机": "عشوائي",
       "最多点赞": "الأكثر إعجابًا", "最多观看": "الأكثر مشاهدة", "最新发布": "الأحدث", "标签": "الوسم", "全部": "الكل",
       "输入标签名搜索，例如：素人、巨乳、动漫 / 二次元": "ابحث باسم الوسم، مثل: 素人، 巨乳، アニメ・二次元",
-      "排行榜选项无效": "خيارات الترتيب غير صالحة", "分类选项无效": "خيارات التصنيف غير صالحة", "未知视频列表": "قائمة فيديوهات غير معروفة",
+      "排行榜选项无效": "خيارات الترتيب غير صالحة", "时长": "المدة", "按时长": "الأطول", "0-5分钟": "0-5 دقائق", "5-15分钟": "5-15 دقيقة", "15-30分钟": "15-30 دقيقة", "30分钟-1小时": "30 دقيقة-ساعة", "1小时以上": "أكثر من ساعة", "时长选项无效": "خيارات المدة غير صالحة", "分类选项无效": "خيارات التصنيف غير صالحة", "未知视频列表": "قائمة فيديوهات غير معروفة",
       "页码无效": "رقم الصفحة غير صالح", "视频编号无效": "معرّف الفيديو غير صالح", "影片不存在": "الفيديو غير موجود", "访问受限": "الوصول مقيّد",
       "站点返回 HTTP {status}": "أعاد الموقع HTTP {status}", "站点数据解析失败": "تعذّر تحليل بيانات الموقع", "标签数据解析失败": "تعذّر تحليل بيانات الوسوم",
       "该视频暂无可用播放地址": "لا يتوفر رابط تشغيل لهذا الفيديو", "评论暂不支持此操作": "إجراء التعليقات هذا غير مدعوم",
     },
   },
-  key: 'pektino', name: 'Pektino', version: '0.0.3', minAppVersion: '0.13.6',
+  key: 'pektino', name: 'Pektino', version: '0.0.4', minAppVersion: '0.13.6',
   type: 'video', category: 'adult', color: '#1D9BF0',
   description: 'X（Twitter）成人视频排行榜，支持日榜、周榜、月榜、标签分类、搜索与 MP4 播放',
   homepage: 'https://pektino.com', domains: ['pektino.com'], language: 'zh',
@@ -100,16 +100,26 @@ Park.register({
         { value: 'trending', label: '飙升' }, { value: 'treasure', label: '宝藏发掘' },
         { value: 'random', label: '随机' },
       ] },
+      { key: 'duration', label: '时长', type: 'select', default: '0,0', values: [
+        { value: '0,0', label: '全部' }, { value: '0,300', label: '0-5分钟' },
+        { value: '300,900', label: '5-15分钟' }, { value: '900,1800', label: '15-30分钟' },
+        { value: '1800,3600', label: '30分钟-1小时' }, { value: '3600,0', label: '1小时以上' },
+      ] },
       { key: 'sort', label: '排序', type: 'select', default: 'favorite', values: [
         { value: 'favorite', label: '最多点赞' }, { value: 'pv', label: '最多观看' },
-        { value: 'created', label: '最新发布' },
+        { value: 'time', label: '按时长' }, { value: 'created', label: '最新发布' },
       ] },
     ] },
     { key: 'category', label: '分类', options: [
       { key: 'category', label: '标签', type: 'select', default: '', dynamic: true, values: [] },
+      { key: 'duration', label: '时长', type: 'select', default: '0,0', values: [
+        { value: '0,0', label: '全部' }, { value: '0,300', label: '0-5分钟' },
+        { value: '300,900', label: '5-15分钟' }, { value: '900,1800', label: '15-30分钟' },
+        { value: '1800,3600', label: '30分钟-1小时' }, { value: '3600,0', label: '1小时以上' },
+      ] },
       { key: 'sort', label: '排序', type: 'select', default: 'favorite', values: [
         { value: 'favorite', label: '最多点赞' }, { value: 'pv', label: '最多观看' },
-        { value: 'created', label: '最新发布' },
+        { value: 'time', label: '按时长' }, { value: 'created', label: '最新发布' },
       ] },
     ] },
   ],
@@ -117,7 +127,8 @@ Park.register({
 
   BASE: 'https://pektino.com',
   RANGES: ['timely', 'weekly', 'monthly', 'all', 'trending', 'treasure', 'random'],
-  SORTS: ['favorite', 'pv', 'created'],
+  SORTS: ['favorite', 'pv', 'time', 'created'],
+  DURATIONS: ['0,0', '0,300', '300,900', '900,1800', '1800,3600', '3600,0'],
   ID_RE: /^[A-Za-z0-9_-]{10,40}$/,
   PAGE_SIZE: 50,
 
@@ -226,11 +237,16 @@ Park.register({
     if (byExact) return byExact;
     return tags.find(t => this.tagNames(t).some(n => n.toLowerCase().includes(q))) || null;
   },
-  async listing(range, sort, category, page) {
-    const data = await this.api('/api/media', {
+  async listing(range, sort, category, page, duration) {
+    const parts = String(duration || '0,0').split(',');
+    const minTime = Number(parts[0]) || 0, maxTime = Number(parts[1]) || 0;
+    const params = {
       range, sort, category, page: String(page), per_page: String(this.PAGE_SIZE),
       ids: '', isFilteredOnly: '0', lang: 'zh-CN',
-    });
+    };
+    if (minTime > 0) params.min_time = String(minTime);
+    if (maxTime > 0) params.max_time = String(maxTime);
+    const data = await this.api('/api/media', params);
     if (!data || typeof data !== 'object' || !Array.isArray(data.items)) throw Park.error('PARSE', '站点数据解析失败');
     const current = Number(data.currentPage), last = Number(data.lastPage);
     const seen = new Set(), items = [];
@@ -251,10 +267,12 @@ Park.register({
   async feed(key, req = {}) {
     const page = this.pageNumber(req.page);
     const options = req.options || {};
+    const duration = String(options.duration || '0,0');
+    if (!this.DURATIONS.includes(duration)) throw Park.error('CONFIG', '时长选项无效');
     if (key === 'ranking') {
       const range = String(options.range || 'timely'), sort = String(options.sort || 'favorite');
       if (!this.RANGES.includes(range) || !this.SORTS.includes(sort)) throw Park.error('CONFIG', '排行榜选项无效');
-      return this.listing(range, sort, '', page);
+      return this.listing(range, sort, '', page, duration);
     }
     if (key === 'category') {
       const sort = String(options.sort || 'favorite');
@@ -264,7 +282,7 @@ Park.register({
         const tags = await this.tags();
         if (!tags.some(t => t.code === category)) throw Park.error('CONFIG', '分类选项无效');
       }
-      return this.listing('all', sort, category, page);
+      return this.listing('all', sort, category, page, duration);
     }
     throw Park.error('CONFIG', '未知视频列表');
   },
